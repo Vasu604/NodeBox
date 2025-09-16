@@ -1,163 +1,192 @@
-# NodeBox – Visual Automation Builder
+NodeBox – Visual Automation Builder
 
-**NodeBox** is a visual automation platform inspired by [n8n], built for people who want to automate *anything* with the power of Python.
+NodeBox is a visual automation platform inspired by [n8n], built for people who want to automate anything with the power of Python.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Built%20With-Python-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Desktop-Application-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/github/license/shreyansh-shankar/NodeBox?style=for-the-badge" />
-</p>
+<p align="center"> <img src="https://img.shields.io/badge/Built%20With-Python-blue?style=for-the-badge" /> <img src="https://img.shields.io/badge/Desktop-Application-orange?style=for-the-badge" /> <img src="https://img.shields.io/github/license/shreyansh-shankar/NodeBox?style=for-the-badge" /> <img src="https://img.shields.io/github/stars/shreyansh-shankar/NodeBox?style=for-the-badge" /> <img src="https://img.shields.io/github/issues/shreyansh-shankar/NodeBox?style=for-the-badge" /> </p>
+📖 Table of Contents
 
-## 🎨 How NodeBox Works
+🎨 How NodeBox Works
 
-At its core, **NodeBox** lets you design workflows on a **canvas-like interface**, where you can:
+⚡ Key Idea
 
-- 🎯 **Drag, drop, and connect nodes**
-- 🧩 Each **node is just Python code**:  
-   it can receive inputs, process them, and return outputs
-- 🔗 Combine nodes to build **simple scripts → advanced multi-step automations**
+🤖 AI Integration with Ollama
 
-> 💡 **Unlike traditional automation tools that lock you into pre-defined actions, NodeBox gives you the full flexibility of Python — limited only by your creativity.**
+🚀 What You Can Do
 
----
+💻 Installation Guide
 
-## ⚡ Key Idea  
+⚙️ Create Your First Automation
 
-👉 *If you can write Python, you can automate it with NodeBox.*
+🔧 Example Use Cases
 
----
+🤝 Contributing
 
-## 🤖 AI Integration with Ollama  
+📜 License
 
-One of the **standout features** of NodeBox is its **deep integration with [Ollama](https://ollama.com/)**.  
-Since much of modern automation relies on AI, NodeBox allows you to:
+🎨 How NodeBox Works
 
-- 🔍 **Browse** Ollama models  
-- ⬇️ **Download & manage** models locally  
-- 🔗 **Integrate LLMs** directly into your workflows  
+At its core, NodeBox lets you design workflows on a canvas-like interface, where you can:
 
-✨ This means you can build **AI-powered automations** without pricey API keys.  
-Everything runs **locally, offline, and under your control**.
+🎯 Drag, drop, and connect nodes
 
----
+🧩 Each node is just Python code: it can receive inputs, process them, and return outputs
 
-## 🚀 What You Can Do with NodeBox  
+🔗 Combine nodes to build simple scripts → advanced multi-step automations
 
-- ⚙️ Automate repetitive tasks  
-- 🧠 Build **custom AI-driven workflows**  
-- 🌐 Connect & process data from multiple sources  
-- 🔒 Stay private with **local execution**
+💡 Unlike traditional automation tools with pre-defined actions, NodeBox gives you the full flexibility of Python — limited only by your creativity.
 
----
+⚡ Key Idea
 
-🚀 Installation Guide
+👉 If you can write Python, you can automate it with NodeBox.
 
-Follow these steps to set up the application from source:
+🤖 AI Integration with Ollama
 
-### 1. Prerequisites
+One of the standout features of NodeBox is its deep integration with Ollama
+.
 
-Before installing, make sure you have the following installed on your system:
+With NodeBox, you can:
 
-- Python 3.10+ [click here](https://www.python.org/downloads/)
-- Ollama [click here](https://ollama.com/)
-- PyQt6 (`pip install PyQt6`)
+🔍 Browse Ollama models
 
-### 2. Clone repository
-```bash
+⬇️ Download & manage models locally
+
+🔗 Integrate LLMs directly into your workflows
+
+✨ This enables AI-powered automations without expensive API keys — everything runs locally, offline, and under your control.
+
+🚀 What You Can Do with NodeBox
+
+⚙️ Automate repetitive tasks
+
+🧠 Build custom AI-driven workflows
+
+🌐 Connect & process data from multiple sources
+
+🔒 Stay private with local execution
+
+💻 Installation Guide
+<details> <summary>🔽 Expand Installation Steps</summary>
+1️⃣ Prerequisites
+
+Python 3.10+
+
+Ollama
+
+Install PyQt6:
+
+pip install PyQt6
+
+2️⃣ Clone Repository
 git clone https://github.com/shreyansh-shankar/NodeBox.git
 cd NodeBox
-```
 
-### 3. Create a Virtual Environment (Recommended)
-```bash
+3️⃣ Create a Virtual Environment (Recommended)
 python -m venv venv
-```
 
-**Activate it:**
-- Linux/Mac:
-```bash
+
+Activate it:
+
+Linux/Mac:
+
 source venv/bin/activate
-```
 
-- Windows:
-```bash
+
+Windows:
+
 venv\Scripts\activate
-```
 
-### 5. Setup Ollama
+4️⃣ Setup Ollama
 
-- Install Ollama following the official [guide](https://ollama.com/)
-- Run the command in terminal to check installation: `ollama --version`.
-- Run the command: `ollama serve`. If it starts a server or returns something like `ollama is already runniing`, you are good to go.
+Install Ollama using the guide
 
-### 6. Run the application
-```bash
+Verify installation:
+
+ollama --version
+
+
+Run server:
+
+ollama serve
+
+
+If you see ollama is already running, you’re good to go ✅
+
+5️⃣ Run the Application
 python main.py
-```
 
----
+</details>
+⚙️ How to Create Your First Automation
+1. Open the Application – Start the app.
+2. Browse Models – Head to Browse Models section.
+3. Download a small model (recommended for first setup).
+4. Verify in "View Local Models".
+5. Create a New Automation – Give it a name.
+6. Open Automation Editor – Select & click Edit.
+7. Add a Node – Right-click canvas → Add Node.
+8. Edit the Node – Write custom Python code.
+9. Run & Test – Check outputs and logs.
+10. Connect More Nodes – Input → Process → Output.
+11. Run Workflow – Click Run.
+12. Debug & Iterate – Adjust if something breaks.
+13. Save – Don’t forget to save your automation.
 
-## 🚀 How to Create Your First Automation
 
-Follow these steps to build your very first automation inside the app:
-```plaintext
-- Open the Application – Start the app from your system.
-- Browse Models – Head over to the Browse Models section.
-- Pick a small model (recommended for first-time setup).
-- Click Download.
-- Verify Download – Go to View Local Models to ensure the model is installed.
-- Create a New Automation – Click New Automation and give it a name.
-- Open Automation Editor – Select your automation and click Edit.
-- Add a Node – Right-click on the canvas and choose Add Node.
-- Edit the Node – Click on the node and click on the open button.
-- This will open the Node Editor, where you can write custom Python code.
-- Run and test the node to ensure it works as expected.
-- Build More Nodes – Add additional nodes (e.g., input, processing, output).
-- Connect Nodes – Drag from one node’s output port to another’s input port to link them.
-- Run the Automation – Once connected, click Run to test the complete workflow.
-- Debug & Iterate – If something breaks, check node logs and update code accordingly.
-- Save Your Work – Don’t forget to save your automation for later use.
-```
-💡 Tip: Start small (like a text-to-text pipeline) before experimenting with complex multi-node automations.
+💡 Tip: Start simple (e.g., text → transform → output) before building complex pipelines.
 
-## 🔧 Example Use Cases
-- 🤖 Run a local LLM to summarize documents
-- 📂 Watch a folder and auto-organize files
-- 🌍 Scrape data from websites and process it
-- 🔔 Send notifications when system events occur
-- ⚙️ Chain together AI models + traditional scripts
+🔧 Example Use Cases
 
-<section id="contributing">
-  <h2>🤝 Contributing</h2>
-  <p>
-    We welcome contributions from the community! Whether it's bug fixes, new features, documentation improvements, or
-    testing, your help is appreciated.
-  </p>
+🤖 Run a local LLM to summarize documents
 
-  <h3>Steps to Contribute</h3>
-  <ol>
-    <li>Fork the repository on GitHub.</li>
-    <li>Clone your fork to your local system.</li>
-    <li>Create a new branch for your feature or fix.</li>
-    <li>Make your changes with proper commits.</li>
-    <li>Push your branch to your fork on GitHub.</li>
-    <li>Open a Pull Request to the main repository.</li>
-  </ol>
+📂 Watch a folder & auto-organize files
 
-  <h3>Contribution Guidelines</h3>
-  <ul>
-    <li>Keep your code clean and well-documented.</li>
-    <li>Follow the existing coding style.</li>
-    <li>Write meaningful commit messages.</li>
-    <li>Test your changes before submitting.</li>
-  </ul>
+🌍 Scrape and process website data
 
-  <p>
-    For more details, visit our website:  
-    <a href="https://nodeboxlab.web.app" target="_blank">🌐 nodeboxlab.web.app</a>
-  </p>
-</section>
+🔔 Send system notifications
 
-## 📜 License
+⚙️ Chain AI + Python scripts for powerful workflows
 
-MIT License – free to use, modify, and distribute.
+🤝 Contributing
+
+We welcome contributions from the community! 🎉
+
+Steps to Contribute
+
+Fork the repo
+
+Clone your fork
+
+Create a feature branch
+
+Make changes with meaningful commits
+
+Push your branch
+
+Open a Pull Request
+
+Contribution Guidelines
+
+Keep code clean & documented
+
+Follow existing coding style
+
+Write meaningful commit messages
+
+Test before submitting
+
+🌐 More details: nodeboxlab.web.app
+
+📜 License
+
+This project is licensed under the MIT License – free to use, modify, and distribute.
+
+✨ With these improvements:
+
+Added badges (stars, issues, license).
+
+Added Table of Contents for easy navigation.
+
+Installation steps are now in a collapsible section.
+
+Improved structure & consistency of headings.
+
+Clearer examples & tips for first-time users.
